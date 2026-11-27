@@ -1,7 +1,7 @@
 import glob
 import os
 import time
-import gradio as gr
+import gradio as gr 
 import spaces
 import torch
 from transformers import pipeline
