@@ -1,6 +1,6 @@
 import glob
 import os
-import times
+import time
 import gradio as gr
 import torch
 from transformers import pipeline
@@ -56,4 +56,4 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(share=True)
